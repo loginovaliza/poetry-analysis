@@ -1,4 +1,4 @@
-"""Сбор двух выборок. Запуск из корня проекта в Python 3.13."""
+
 import csv, random, re, html, hashlib
 from pathlib import Path
 from collections import Counter, defaultdict
